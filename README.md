@@ -24,8 +24,3 @@ Aplikasi web berbasis **PHP Native** dan **MySQL** yang dikembangkan untuk menge
 5. Import file database `transaksi_schema.sql` yang ada di dalam repository ini ke database `pos_db`.
 6. Buka browser dan akses aplikasi melalui URL:
    `http://localhost/pos-kasir/login.php` (atau sesuaikan dengan port XAMPP kamu, misal `http://localhost:8080/pos-kasir/login.php`).
-
-## 👨‍💻 Penyusun
-* **Nama:** Zenedine Al asyi Rahman
-* **Kelas:** XI PPLG 2
-* **Sekolah:** SMKN 1 Depok
